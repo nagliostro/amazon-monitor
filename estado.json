@@ -3,12 +3,14 @@
     "status": "indisponivel",
     "preco": 8926.2,
     "motivo": "vendedor não é a Amazon (Vendido por GAME GAMES GAME GAMES Vendid)",
-    "alterado_em": "2026-11-29 19:50"
+    "alterado_em": "2026-11-29 19:50",
+    "aviso": "a loja pediu captcha; tenta de novo na próxima"
   },
   "nintendo-switch-2-pro-controller": {
     "status": "indisponivel",
     "preco": 1329.9,
     "motivo": "vendedor não é a Amazon (Enviado / Vendido GX Group ⭐⭐⭐⭐⭐ GX Grou)",
-    "alterado_em": "2026-11-28 21:36"
+    "alterado_em": "2026-11-28 21:36",
+    "aviso": "a loja pediu captcha; tenta de novo na próxima"
   }
 }
