@@ -3,12 +3,14 @@
     "status": "indisponivel",
     "preco": null,
     "motivo": "",
-    "alterado_em": "2026-12-01 01:58"
+    "alterado_em": "2026-12-01 01:58",
+    "aviso": "a loja bloqueou a leitura (HTTP 503)"
   },
   "nintendo-switch-2-pro-controller": {
     "status": "indisponivel",
     "preco": null,
     "motivo": "",
-    "alterado_em": "2026-12-01 20:30"
+    "alterado_em": "2026-12-01 20:30",
+    "aviso": "a loja bloqueou a leitura (HTTP 503)"
   }
 }
