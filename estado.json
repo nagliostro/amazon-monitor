@@ -3,12 +3,14 @@
     "status": "indisponivel",
     "preco": 6934.9,
     "motivo": "vendedor não é a Amazon (Vendido por REDELINE REDELINE Vendido po)",
-    "alterado_em": "2026-12-31 15:38"
+    "alterado_em": "2026-12-31 15:38",
+    "aviso": "a loja pediu captcha; tenta de novo na próxima"
   },
   "nintendo-switch-2-pro-controller": {
     "status": "indisponivel",
     "preco": null,
     "motivo": "",
-    "alterado_em": "2026-12-16 00:09"
+    "alterado_em": "2026-12-16 00:09",
+    "aviso": "a loja pediu captcha; tenta de novo na próxima"
   }
 }
